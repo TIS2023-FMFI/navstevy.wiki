@@ -1,6 +1,6 @@
 # Poradové číslo stretnutia: 1.
 
-# Stretnutie 11.10.2023 14:00
+## Stretnutie 11.10.2023 14:00
 
 
 Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, Ľuboš Hellesch
