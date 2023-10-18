@@ -4,7 +4,8 @@
 
 Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, Ľuboš Hellesch
 
-Priebeh stretnutia:
+### Priebeh stretnutia:
+
 1. Zhodnotenie práce od minulého stretnutia.
 2. Ujasnenie si predstavy o aplikácií podľa poznámok zo stretnutia so zadáveteľom.
 3. Prebrať dizajn aplikácie (User interface).
@@ -12,7 +13,7 @@ Priebeh stretnutia:
 5. Dohodnutie práce na nasledujúci týždeň.
 
 
-Výsledky stretnutia:
+### Výsledky stretnutia:
 
 **1. Zhodnotenie práce od minulého stretnutia.**
 - Druhé stretnutie so zadávateľom prebehlo úspešne, zadávateľ odpovedal na všetky otázky, ktoré sme mu v predstihu zaslali do emailu. Poznámky zo stretnutia sú v docs/stretnutie_17_10.txt (Issue #6).
