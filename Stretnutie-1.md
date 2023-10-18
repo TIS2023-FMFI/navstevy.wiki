@@ -5,7 +5,8 @@
 
 Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, Ľuboš Hellesch
 
-Priebeh stretnutia:
+### Priebeh stretnutia:
+
 1. Ujasnenie si nejsností so zadaním
 2. Zapísať otázky pre zadávateľa do emailu
 3. Dohodnutie stretnutia so zadavateľom
@@ -13,7 +14,7 @@ Priebeh stretnutia:
 5. Rozdelenie si práce na nasledujúci týždeň
 6. Pridanie úloh do issues
 
-Výsledky stretnutia:
+### Výsledky stretnutia:
 
 1. Ujasnenie si nejsností so zadaním
 2. Zapísať otázky pre zadávateľa do emailu
@@ -43,7 +44,6 @@ Tomáš Iványi napíše všeobecný popis do katalógu požiadaviek a pošle Ľ
 Tomáš Búcsi a Timotej Melkovič napíšu Špecifické požiadavky do katalógu požiadaviek a pošlú Lubošovi
 Timotej Melkovič napíše zadávateľovi s otázkami o nejasnostiach a s cielom dohodnúť ďalšie stretnutie
 Všetci si naštudujú siete a možnosť pripojenia tabletu k PC
-
 
 6. Pridanie úloh do issues
 Pridané úlohy
