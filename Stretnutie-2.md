@@ -1,8 +1,8 @@
 # Poradové číslo stretnutia: 2.
 
-## Stretnutie 18.10.2023 12:00-13:00, 14:00-(Doplníme)
+## Stretnutie 18.10.2023 12:00-13:00
 
-Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, Ľuboš Hellesch
+Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi
 
 ### Priebeh stretnutia:
 
@@ -28,7 +28,7 @@ Postupne sme si prešli poznámky zo stretnutia so zadávateľom (Issue #6). Roz
 (Issue #7).
 
 **3. Prebrať dizajn aplikácie (User interface)**
-
+Na papier sme si nakreslili predstavu ako bude aplikácia vyzerať pre použivateľa
 
 **4. Napísať mail zadáveteľovi ohľadom poslania potrebných dodatočných informácií.**
 Mail napísaný, čakáme na odpoveď. Issue #6 V maily si žiadame o zaslanie informacii o tablete(android, model tabletu), pravidlach prevadzky, piktogramoch, otazok pre zákazníka na hodnotenie prevádzky.
