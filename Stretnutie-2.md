@@ -9,7 +9,7 @@ Priebeh stretnutia:
 1. Zhodnotenie práce od minulého stretnutia.
 2. 
 3.
-4. Napísať mail zadáveteľovi.
+4. Napísať mail zadáveteľovi ohľadom poslania potrebných dodatočných informácií.
 5. Dohodnutie práce na nasledujúci týždeň.
 
 
