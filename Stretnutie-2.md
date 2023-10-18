@@ -13,6 +13,7 @@ Priebeh stretnutia:
 
 
 Výsledky stretnutia:
+
 **1. Zhodnotenie práce od minulého stretnutia.**
 - Druhé stretnutie so zadávateľom prebehlo úspešne, zadávateľ odpovedal na všetky otázky, ktoré sme mu v predstihu zaslali do emailu. Poznámky zo stretnutia sú v docs/stretnutie_17_10.txt (Issue #6).
 - Po stretnutí sa nám veľa nejasností odstránilo, vzniklo aj pár nových - Aplikácia musí bežať v user space (Issue #6).
@@ -23,8 +24,6 @@ Výsledky stretnutia:
 Postupne sme si prešli poznámky zo stretnutia so zadávateľom (Issue #6). Rozoberali sme ako by sme mohli riešiť rôzne problémy. Vznikol nám nový problém. Zadávateľ chce ukladať údaje do súboru na ploche, kde budú v riadku informácie o jednej návšteve aj s podpisom. Zadávateľ si tieto údaje predstavoval ako pekne naformátovanú excel tabuľku, kde nebudú iba textové dáta ale aj binárny obrázok podpisu. Na tento účel sme vytvorili Issue #7
 
 **3. Prebrať dizajn aplikácie (User interface)**
-
-
 
 
 **4. Napísať mail zadáveteľovi ohľadom poslania potrebných dodatočných informácií.**
