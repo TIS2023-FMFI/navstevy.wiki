@@ -20,3 +20,10 @@ Podľa opraveného katalógu požiadaviek sme doplnili chýbajúce časti v náv
 
 **3. Tvorba GIU pre tabletovú aplikáciu.**
 Vytvorili sme návrh pre GUI tabletovej aplikácií podľa Katalógu požiadaviek a podľa usúdenia všetkých členov tímu.
+
+### Dohodnutie práce na nasledujúci týždeň:
+- Spraviť class diagram
+- Poslať katalóg požiadaviek na potvrdenie zadávateľovi
+- Vytvoriť prezentáciu pre tablet
+- Vytvoriť testovaciu aplikáciu pre PC a poslať zadávateľovi (kontrola spustenia v user space)
+- Sekvenčný diagram
