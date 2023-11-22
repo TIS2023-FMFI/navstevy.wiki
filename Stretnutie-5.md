@@ -23,7 +23,8 @@ Katalóg požiadaviek, GUI, Testovacia aplikácia poslaná zadávateľovi, vznik
 4. Class diagram je super, všetci ho chvália.
 
 
-## Rozdelenie práce na naslédujúci týždeň.
+## Dohodnutie práce na budúci týždeň: 
+
 
 
 
