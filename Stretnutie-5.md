@@ -24,7 +24,9 @@ Katalóg požiadaviek, GUI, Testovacia aplikácia poslaná zadávateľovi, vznik
 
 
 ## Dohodnutie práce na budúci týždeň: 
-
+- preklad prezentácie do angličtiny
+- ďalšia práca na implementácii desktopovej aplikácie
+- dodatočná komunikácia so zadávateľom
 
 
 
