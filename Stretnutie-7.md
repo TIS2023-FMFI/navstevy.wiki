@@ -24,8 +24,13 @@ Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, 
 
 
 ## Dohodnutie práce na budúci týždeň: 
+Všetci: Vytvoriť plán implementácie. Ako budeme postupovať pri implmentovaní. 
 
+Timotej: Začať implementovať model komunikácie.
 
+Tomáš I. + Ľuboš: Pokračovať v implmentovaní PC aplikácie. 
+
+Tomáš B. + Timotej: Začať v tvorbe Andorid aplikácie.
 
 
 
