@@ -13,11 +13,12 @@ Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, 
 5. Ako budeme pokračovať s implementáciou.
 
 
-
 ### Výsledky stretnutia:
 1. Všetci členovia si svedomito plnia svoje povinnosti. Návrh bol vytvorený Timotejom, taktiež vytvoril sekvenčný diagram softvéru. Tomáš B. vytvoril komponent diagram softvéru. Tomáš I. a Luboš robili prieskum technológii pre implementáciu GUI a našli vhodnú knižnicu s ktorou začali pracovať.
 
-2. Všetci členovia si dôkladne prezreli vytvorené diagrami, a 
+2. Všetci členovia si dôkladne prezreli vytvorené diagrami, a po vysvetlení a drobných úpravách boli nahrané na github do súboru docs/navrh.
+
+3. Vytvorený súbor návrhu bol dôkladne prediskutovaný a prezretý. 
 
 ## Dohodnutie práce na budúci týždeň: 
 
