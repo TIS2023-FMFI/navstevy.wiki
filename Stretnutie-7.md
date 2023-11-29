@@ -15,8 +15,9 @@ Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, 
 
 
 ### Výsledky stretnutia:
-1. Všetci členovia si svedomito plnia svoje povinnosti. 
+1. Všetci členovia si svedomito plnia svoje povinnosti. Návrh bol vytvorený Timotejom, taktiež vytvoril sekvenčný diagram softvéru. Tomáš B. vytvoril komponent diagram softvéru. Tomáš I. a Luboš robili prieskum technológii pre implementáciu GUI a našli vhodnú knižnicu s ktorou začali pracovať.
 
+2. Všetci členovia si dôkladne prezreli vytvorené diagrami, a 
 
 ## Dohodnutie práce na budúci týždeň: 
 
