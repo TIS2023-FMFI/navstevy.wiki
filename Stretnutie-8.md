@@ -7,7 +7,7 @@ Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, 
 
 ### Priebeh stretnutia:
 1. Zhrnutie práce za posledný týždeň
-2. Skontrolovanie návrhu
+2. Skontrolovanie opraveného návrhu
 3. Riešili sme implementáciu
 4. Akú knižnicu použijeme na obrázky
 
