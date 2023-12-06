@@ -15,20 +15,17 @@ Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, 
 
 ### Výsledky stretnutia:
 1. Všetci členovia si svedomito plnia svoje povinnosti. Implementácia je v plnom prúde
-
 2. Návrh sme skontrolovali
-
 3. Ako všetci postupujeme pri programovaní. Pozreli sme si postup všetkých členov. Všetko ide v poriadku.
-
-4. Pre python stranu budeme používať PIL.
+4. Pre python stranu budeme používať PIL. Pre kotlin existuje BitMap
 
 
 ## Dohodnutie práce na budúci týždeň: 
-Všetci: Implementuje
+Všetci: Implementujeme.
 
 Timotej: Dokončiť classy komunikácie.
 
-Tomáš I. + Ľuboš: Pokračovať v implmentovaní PC aplikácie. 
+Tomáš I. + Ľuboš: Pokračovať v implmentovaní PC aplikácie.  
 
 Tomáš B. + Timotej: Dať dokopy komunikáciu a android aplikáciu.
 
