@@ -14,14 +14,14 @@ Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, 
 
 ### Výsledky stretnutia:
 1. Návrh implementácie vyzerá fajn
-2. 
+2. Napísali sme testovacie scenáre
 
 
 ## Dohodnutie práce na budúci týždeň: 
-Všetci: Implementujeme.
+Tomáš I: Dokončenie zobrazenia história a zapojenie filtrov + prebiehajúce návštevy
+Tomáš B: Dokončenie prezentačného fragmentu, urobenie confirmation fragment, zistiť ako konvertovať view do bitmapy
+Timotej: Dokončenie komunikácie a zapojenie do mobilnej aplikácie. Poslanie bitmapy cez socket
+Ľuboš: Mechanika filtrovania
 
-Timotej: Dokončiť classy komunikácie.
 
-Tomáš I. + Ľuboš: Pokračovať v implmentovaní PC aplikácie.  
 
-Tomáš B. + Timotej: Dať dokopy komunikáciu a android aplikáciu.
