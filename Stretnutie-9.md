@@ -21,10 +21,11 @@ Stretnutia sa zúčastnili: Timotej Melkovič, Tomáš Búcsi, Tomáš Iványi, 
 
 
 ## Dohodnutie práce na budúci týždeň: 
-Všetci: 
 
-Timotej: Dokončiť classy komunikácie.
+Timotej: Napísať zápisnicu
 
-Tomáš I. + Ľuboš: Pokračovať v implmentovaní PC aplikácie.  
+Tomáš I.: Zo zoznamov vytvárať tabuľky v GUI 
 
-Tomáš B. + Timotej: Dať dokopy komunikáciu a android aplikáciu.
+Tomáš B.: Stiahnutie všetkých slidov vo formáte png a začať robiť presentation fragment
+
+Ľuboš: Dopíše dokumentáciu
